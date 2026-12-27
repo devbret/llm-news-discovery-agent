@@ -19,7 +19,11 @@
     <script id="app-config" type="application/json">
       {{ config | tojson }}
     </script>
-    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+    <script
+      type="module"
+      src="{{ url_for('static', filename='js/main.js') }}"
+      defer
+    ></script>
   </head>
   <body>
     <header class="topbar">
